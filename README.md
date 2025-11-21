@@ -23,7 +23,7 @@ Aplikasi ini dibuat dengan tujuan untuk mempelajari dasar-dasar Kotlin lanjutan 
 - [Gradle] - sistem build otomatis untuk Android Studio
 
 ## Preview
-Berikut Tampilan 30 Days Of Fitness
+Berikut Tampilan Dessert Clicker
 
 ![Preview](images/preview1.jpg)
 ![Preview](images/preview.jpg)
