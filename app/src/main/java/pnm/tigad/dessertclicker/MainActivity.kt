@@ -291,7 +291,7 @@ private fun DessertsSoldInfo(dessertsSold: Int, modifier: Modifier = Modifier) {
     }
 }
 
-@Preview
+@Preview(showBackground = true )
 @Composable
 fun MyDessertClickerAppPreview() {
     DessertClickerTheme {
